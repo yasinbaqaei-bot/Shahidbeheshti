@@ -1,0 +1,6 @@
+{
+  "name": "Beheshti School Portal",
+  "description": "وب‌سایت رسمی و سامانه مدیریت محتوای دبیرستان دوره اول متوسطه پسرانه شهید بهشتی ناحیه دو ری — دانش، تلاش، افتخار",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
